@@ -6,7 +6,7 @@ metadata:
   name: soda-contracts
   namespace: nada
 spec:
-  image: europe-north1-docker.pkg.dev/nais-management-233d/nada/nada-soda-contracts:2026.11.25.121129
+  image: europe-north1-docker.pkg.dev/nais-management-233d/nada/nada-soda-contracts:2026.12.02.142029
   accessPolicy:
     outbound:
       rules:
