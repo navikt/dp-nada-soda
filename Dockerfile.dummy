@@ -1,1 +1,1 @@
-FROM ghcr.io/navikt/nada-soda/soda-contracts:2026.12.10.120856
+FROM ghcr.io/navikt/nada-soda/soda-contracts:2026.12.15.093006
